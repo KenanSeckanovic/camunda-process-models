@@ -1,0 +1,90 @@
+{
+  "components": [
+    {
+      "text": "Ergebnisse der Analyse:",
+      "type": "text",
+      "layout": {
+        "row": "Row_0mlv19b",
+        "columns": null
+      },
+      "id": "Field_15e4u68"
+    },
+    {
+      "label": "Top-Risikosegment",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_1etbbqk",
+        "columns": null
+      },
+      "id": "Field_1ctqq45",
+      "key": "riskTopSegment",
+      "disabled": false,
+      "readonly": true
+    },
+    {
+      "label": "Überlastungswahrscheinlichkeit",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_14vkchr",
+        "columns": null
+      },
+      "id": "Field_198eslk",
+      "key": "riskScore",
+      "readonly": true
+    },
+    {
+      "label": "Empfehlung der Analyse",
+      "type": "textarea",
+      "layout": {
+        "row": "Row_12ymhv1",
+        "columns": null
+      },
+      "id": "Field_0mc2ziz",
+      "key": "riskRecommendation",
+      "readonly": true
+    },
+    {
+      "label": "Ergebnisentscheidung",
+      "values": [
+        {
+          "label": "Keine Maßnahme erforderlich",
+          "value": "NO_MEASURE"
+        },
+        {
+          "label": "Maßnahme erforderlich",
+          "value": "REQUIRED"
+        },
+        {
+          "label": "Simulation erneut ausführen",
+          "value": "REPEAT"
+        }
+      ],
+      "type": "radio",
+      "layout": {
+        "row": "Row_0bseuy6",
+        "columns": null
+      },
+      "id": "Field_02pp4ib",
+      "key": "decision"
+    },
+    {
+      "label": "Prozess abbrechen?",
+      "type": "checkbox",
+      "layout": {
+        "row": "Row_0cwtjwx",
+        "columns": null
+      },
+      "id": "Field_1pb8d25",
+      "key": "abortRequested"
+    }
+  ],
+  "type": "default",
+  "id": "review-result-form",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.8.0",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.42.0"
+  },
+  "schemaVersion": 19
+}

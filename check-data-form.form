@@ -1,0 +1,349 @@
+{
+  "components": [
+    {
+      "text": "Segment A - Wohngebiet -------------------------------------",
+      "type": "text",
+      "layout": {
+        "row": "Row_1exm4f6",
+        "columns": null
+      },
+      "id": "Field_1lewx2c"
+    },
+    {
+      "text": "Segent B - Gewerbegebiet ------------------------------------",
+      "type": "text",
+      "layout": {
+        "row": "Row_1exm4f6",
+        "columns": null
+      },
+      "id": "Field_0yhl7fp"
+    },
+    {
+      "label": "Aktuelle Last Segment A (kW)",
+      "type": "number",
+      "layout": {
+        "row": "Row_01lx11m",
+        "columns": null
+      },
+      "id": "Field_1axsmg5",
+      "key": "last_A",
+      "validate": {
+        "min": "0",
+        "required": true
+      }
+    },
+    {
+      "label": "Aktuelle Last Segment B (kW)",
+      "type": "number",
+      "layout": {
+        "row": "Row_01lx11m",
+        "columns": null
+      },
+      "id": "Field_0bamnwa",
+      "key": "last_B",
+      "validate": {
+        "min": "0",
+        "required": true
+      }
+    },
+    {
+      "label": "Erwartete Last Segment A in 24h (kW)",
+      "type": "number",
+      "layout": {
+        "row": "Row_02ynx9t",
+        "columns": null
+      },
+      "id": "Field_0t1h42m",
+      "key": "erwartung_A",
+      "validate": {
+        "min": "0",
+        "required": true
+      }
+    },
+    {
+      "label": "Erwartete Last Segment B in 24h (kW)",
+      "type": "number",
+      "layout": {
+        "row": "Row_02ynx9t",
+        "columns": null
+      },
+      "id": "Field_07gvpsj",
+      "key": "erwartung_B",
+      "validate": {
+        "min": "0",
+        "required": true
+      }
+    },
+    {
+      "label": "Wetterlage Segment A",
+      "values": [
+        {
+          "label": "gut",
+          "value": "gut"
+        },
+        {
+          "label": "mittel",
+          "value": "mittel"
+        },
+        {
+          "label": "schlecht",
+          "value": "schlecht"
+        }
+      ],
+      "type": "select",
+      "layout": {
+        "row": "Row_06vgqcl",
+        "columns": null
+      },
+      "id": "Field_1uupttx",
+      "key": "wetter_A",
+      "validate": {
+        "required": true
+      },
+      "searchable": false
+    },
+    {
+      "label": "Wetterlage Segment B",
+      "values": [
+        {
+          "label": "gut",
+          "value": "gut"
+        },
+        {
+          "label": "mittel",
+          "value": "mittel"
+        },
+        {
+          "label": "schlecht",
+          "value": "schlecht"
+        }
+      ],
+      "type": "select",
+      "layout": {
+        "row": "Row_06vgqcl",
+        "columns": null
+      },
+      "id": "Field_1m4k3dw",
+      "key": "wetter_B",
+      "validate": {
+        "required": true
+      }
+    },
+    {
+      "label": "Störfälle Segment A (letztes Jahr)",
+      "type": "number",
+      "layout": {
+        "row": "Row_0iwnfu7",
+        "columns": null
+      },
+      "id": "Field_18b4of8",
+      "key": "stoerfaelle_A",
+      "validate": {
+        "min": "0",
+        "required": true
+      },
+      "properties": {},
+      "decimalDigits": 0
+    },
+    {
+      "label": "Störfälle Segment B (letztes Jahr)",
+      "type": "number",
+      "layout": {
+        "row": "Row_0iwnfu7",
+        "columns": null
+      },
+      "id": "Field_0dfs4ep",
+      "key": "stoerfaelle_B",
+      "decimalDigits": 0,
+      "validate": {
+        "required": true,
+        "min": "0"
+      }
+    },
+    {
+      "text": "Segment C - Landwirtschaft ----------------------------------",
+      "type": "text",
+      "layout": {
+        "row": "Row_0tv4dw2",
+        "columns": null
+      },
+      "id": "Field_0m701v5"
+    },
+    {
+      "text": "Segment D - Kleines Industriegebiet -------------------------",
+      "type": "text",
+      "layout": {
+        "row": "Row_0tv4dw2",
+        "columns": null
+      },
+      "id": "Field_1evgrpi"
+    },
+    {
+      "label": "Aktulle Last Segment C (kW)",
+      "type": "number",
+      "layout": {
+        "row": "Row_0vmoiww",
+        "columns": null
+      },
+      "id": "Field_1wxbylr",
+      "key": "last_C",
+      "validate": {
+        "min": "0",
+        "required": true
+      }
+    },
+    {
+      "label": "Aktuelle Last Segment D (kW)",
+      "type": "number",
+      "layout": {
+        "row": "Row_0vmoiww",
+        "columns": null
+      },
+      "id": "Field_1oo06ym",
+      "key": "last_D",
+      "validate": {
+        "required": true,
+        "min": "0"
+      }
+    },
+    {
+      "label": "Erwartete Last Segment C in 24h (kW)",
+      "type": "number",
+      "layout": {
+        "row": "Row_0k3fiom",
+        "columns": null
+      },
+      "id": "Field_07tuxd2",
+      "key": "erwartung_C",
+      "validate": {
+        "min": 0,
+        "required": true
+      }
+    },
+    {
+      "label": "Erwartete Last Segment D in 24h (kW)",
+      "type": "number",
+      "layout": {
+        "row": "Row_0k3fiom",
+        "columns": null
+      },
+      "id": "Field_1u16538",
+      "key": "erwartung_D",
+      "validate": {
+        "min": "0",
+        "required": true
+      }
+    },
+    {
+      "label": "Wetterlage Segment C",
+      "values": [
+        {
+          "label": "gut",
+          "value": "gut"
+        },
+        {
+          "label": "mittel",
+          "value": "mittel"
+        },
+        {
+          "label": "schlecht",
+          "value": "schlecht"
+        }
+      ],
+      "type": "select",
+      "layout": {
+        "row": "Row_0auz8fl",
+        "columns": null
+      },
+      "id": "Field_06wkl8g",
+      "key": "wetter_C",
+      "validate": {
+        "required": true
+      }
+    },
+    {
+      "label": "Wetterlage Segment D",
+      "values": [
+        {
+          "label": "gut",
+          "value": "gut"
+        },
+        {
+          "label": "mittel",
+          "value": "mittel"
+        },
+        {
+          "label": "schlecht",
+          "value": "schlecht"
+        }
+      ],
+      "type": "select",
+      "layout": {
+        "row": "Row_0auz8fl",
+        "columns": null
+      },
+      "id": "Field_1o5k600",
+      "key": "wetter_D",
+      "validate": {
+        "required": true
+      }
+    },
+    {
+      "label": "Störfälle Segment C (letztes Jahr)",
+      "type": "number",
+      "layout": {
+        "row": "Row_145dpyy",
+        "columns": null
+      },
+      "id": "Field_06ozyp4",
+      "key": "stoerfaelle_C",
+      "validate": {
+        "required": true,
+        "min": "0"
+      }
+    },
+    {
+      "label": "Störfälle Segment D (letztes Jahr)",
+      "type": "number",
+      "layout": {
+        "row": "Row_145dpyy",
+        "columns": null
+      },
+      "id": "Field_1sws7o9",
+      "key": "stoerfaelle_D",
+      "validate": {
+        "required": true,
+        "min": "0"
+      }
+    },
+    {
+      "label": "Sind die Daten korrekt?",
+      "type": "checkbox",
+      "layout": {
+        "row": "Row_0hih19a",
+        "columns": null
+      },
+      "id": "Field_0ttqr1n",
+      "key": "daten_ok"
+    },
+    {
+      "label": "Prozess abbrechen?",
+      "type": "checkbox",
+      "layout": {
+        "row": "Row_09r7izw",
+        "columns": null
+      },
+      "id": "Field_17iwbz3",
+      "key": "abortRequested"
+    }
+  ],
+  "type": "default",
+  "id": "check-data-form",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.8.0",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.42.0"
+  },
+  "schemaVersion": 19
+}

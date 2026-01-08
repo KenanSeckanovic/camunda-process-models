@@ -1,0 +1,23 @@
+{
+  "components": [
+    {
+      "label": "Prozess abbrechen?",
+      "type": "checkbox",
+      "layout": {
+        "row": "Row_0bb6pt2",
+        "columns": null
+      },
+      "id": "Field_0g0hfh0",
+      "key": "abortRequested"
+    }
+  ],
+  "type": "default",
+  "id": "correct-data-form",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.8.0",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.42.0"
+  },
+  "schemaVersion": 19
+}

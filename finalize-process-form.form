@@ -1,0 +1,36 @@
+{
+  "components": [
+    {
+      "label": "Abschluss bestätigen",
+      "type": "checkbox",
+      "layout": {
+        "row": "Row_1l9sr1j",
+        "columns": null
+      },
+      "id": "Field_1yj11l7",
+      "key": "finalApproved",
+      "validate": {
+        "required": false
+      }
+    },
+    {
+      "label": "Prozess abbrechen?",
+      "type": "checkbox",
+      "layout": {
+        "row": "Row_1scjokg",
+        "columns": null
+      },
+      "id": "Field_1quaxmy",
+      "key": "abortRequested"
+    }
+  ],
+  "type": "default",
+  "id": "finalize-process-form",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.8.0",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.42.0"
+  },
+  "schemaVersion": 19
+}

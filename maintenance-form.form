@@ -1,0 +1,78 @@
+{
+  "components": [
+    {
+      "content": "<p>Bitte erfasse die Maßnahme im Legacy-Wartungssystem:</p>\n<p>\n  <a href=\"https://anhe0003.github.io/this-and-that/Legazy_Maßnahmen_erfassen.html\" target=\"_blank\">\n    Legacy-Maßnahmen-Erfassung öffnen\n  </a>\n</p>\n<p>Übertrage die unten angezeigten Werte in das Formular und klicke dort auf\n<strong>„Maßnahme anlegen“</strong>. Anschließend diese Aufgabe hier abschließen.</p>\n",
+      "type": "html",
+      "layout": {
+        "row": "Row_1nw8qcf",
+        "columns": null
+      },
+      "id": "Field_12uqo2l"
+    },
+    {
+      "label": "Netzsegment",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_100r7vy",
+        "columns": null
+      },
+      "id": "Field_0kdtjjk",
+      "key": "riskTopSegment",
+      "disabled": false,
+      "readonly": true
+    },
+    {
+      "label": "Risiko",
+      "type": "number",
+      "layout": {
+        "row": "Row_13icb3u",
+        "columns": null
+      },
+      "id": "Field_1vhm5c3",
+      "key": "riskScore",
+      "disabled": false,
+      "readonly": true
+    },
+    {
+      "label": "Empohlene Maßnahme",
+      "type": "textarea",
+      "layout": {
+        "row": "Row_01r9k7l",
+        "columns": null
+      },
+      "id": "Field_0c55rj3",
+      "key": "riskRecommendation",
+      "disabled": false,
+      "readonly": true
+    },
+    {
+      "label": "Eintrag im Legacy System wurde angelegt",
+      "type": "checkbox",
+      "layout": {
+        "row": "Row_0ml3zz2",
+        "columns": null
+      },
+      "id": "Field_1mu6kpb",
+      "key": "legacyEntryDone"
+    },
+    {
+      "label": "Prozess abbrechen?",
+      "type": "checkbox",
+      "layout": {
+        "row": "Row_0mdd4f3",
+        "columns": null
+      },
+      "id": "Field_0xtuuo1",
+      "key": "abortRequested"
+    }
+  ],
+  "type": "default",
+  "id": "maintenance-form",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.8.0",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.42.0"
+  },
+  "schemaVersion": 19
+}
